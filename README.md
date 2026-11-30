@@ -193,11 +193,14 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 
+
+---
+
 <!-- QUOTE_WEEKLY_START -->
 ## 💬 Quote of the Week
 
-> "Strive not to be a success, but rather to be of value."
-> — **Albert Einstein**
+> "I've missed more than 9000 shots in my career."
+> — **Michael Jordan**
 
 _Updated: 
 
