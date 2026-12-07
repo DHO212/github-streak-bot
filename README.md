@@ -196,11 +196,14 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 
+
+---
+
 <!-- QUOTE_WEEKLY_START -->
 ## 💬 Quote of the Week
 
-> "I've missed more than 9000 shots in my career."
-> — **Michael Jordan**
+> "Whether you think you can or you think you can't, you're right."
+> — **Henry Ford**
 
 _Updated: 
 
