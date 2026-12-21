@@ -202,11 +202,14 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 
+
+---
+
 <!-- QUOTE_WEEKLY_START -->
 ## 💬 Quote of the Week
 
-> "The function of good software is to make the complex appear simple."
-> — **Grady Booch**
+> "Life is what happens when you're busy making other plans."
+> — **John Lennon**
 
 _Updated: 
 
