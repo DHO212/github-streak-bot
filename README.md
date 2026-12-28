@@ -205,11 +205,14 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 
+
+---
+
 <!-- QUOTE_WEEKLY_START -->
 ## 💬 Quote of the Week
 
-> "Life is what happens when you're busy making other plans."
-> — **John Lennon**
+> "The best way to predict the future is to invent it."
+> — **Alan Kay**
 
 _Updated: 
 
